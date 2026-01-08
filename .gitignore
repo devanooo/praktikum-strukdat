@@ -1,0 +1,17 @@
+# Mac
+.DS_Store
+
+# Binary
+*.exe
+*.out
+main
+
+# Zip / archive
+*.zip
+*.rar
+
+# VS Code temp
+tempCodeRunnerFile.c
+
+# Build folder (optional)
+build/
